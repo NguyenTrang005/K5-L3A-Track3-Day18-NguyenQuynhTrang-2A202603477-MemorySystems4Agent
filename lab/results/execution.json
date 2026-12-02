@@ -1,0 +1,75 @@
+{
+  "timestamp_gmt7": "2026-12-02T22:21:26.932657+07:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "pytest": "8.4.2",
+    "python-dotenv": "1.0.1",
+    "tabulate": "0.9.0"
+  },
+  "base_commit": "fab9df1fdb1654067011e421e7fe56078792d5dc",
+  "code_status": "Implemented files are uncommitted working-tree changes; hashes identify tested source.",
+  "source_sha256": {
+    "lab/src/memory_store.py": "d8f6aa1969a99cabd3f5e7d2fa3f5644bd96340ec60b06b650579d3c8e7555fc",
+    "lab/src/agent_baseline.py": "7ae58ab8dc59453a2bb4578bc47bf30b7a12a23d2ec382a3a18f5d6ab6d7ed15",
+    "lab/src/agent_advanced.py": "526d6e92a8111641b0537343cf73983800cbd7eef960cd14ae46ce12d2d8aded",
+    "lab/src/benchmark.py": "1d6e33a3a75446c2460bb79bd2cf0334c7a27d29d6ab7c9c750f5797e90cb200",
+    "lab/tests/student/test_agents.py": "c5478a698be286678ac60778d3aa710115dd0f92d64c70d829723956ecb0f9b1"
+  },
+  "benchmark_repeat_identical": true,
+  "runs": [
+    {
+      "log": "frozen.txt",
+      "command": [
+        "C:\\Users\\DELL PRECISION 7550\\Downloads\\Tai_lieu_hoc_tap\\Ki_1_2026_2027\\VinAI\\GĐ_2\\Lab_18\\K5-L3A-Track3-Day18-NguyenQuynhTrang-2A202603477-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/check_frozen.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-core.txt",
+      "command": [
+        "C:\\Users\\DELL PRECISION 7550\\Downloads\\Tai_lieu_hoc_tap\\Ki_1_2026_2027\\VinAI\\GĐ_2\\Lab_18\\K5-L3A-Track3-Day18-NguyenQuynhTrang-2A202603477-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-student.txt",
+      "command": [
+        "C:\\Users\\DELL PRECISION 7550\\Downloads\\Tai_lieu_hoc_tap\\Ki_1_2026_2027\\VinAI\\GĐ_2\\Lab_18\\K5-L3A-Track3-Day18-NguyenQuynhTrang-2A202603477-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "lab/tests/student",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-all.txt",
+      "command": [
+        "C:\\Users\\DELL PRECISION 7550\\Downloads\\Tai_lieu_hoc_tap\\Ki_1_2026_2027\\VinAI\\GĐ_2\\Lab_18\\K5-L3A-Track3-Day18-NguyenQuynhTrang-2A202603477-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/tools/test_lab.py",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark.txt",
+      "command": [
+        "C:\\Users\\DELL PRECISION 7550\\Downloads\\Tai_lieu_hoc_tap\\Ki_1_2026_2027\\VinAI\\GĐ_2\\Lab_18\\K5-L3A-Track3-Day18-NguyenQuynhTrang-2A202603477-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "benchmark-repeat.txt",
+      "command": [
+        "C:\\Users\\DELL PRECISION 7550\\Downloads\\Tai_lieu_hoc_tap\\Ki_1_2026_2027\\VinAI\\GĐ_2\\Lab_18\\K5-L3A-Track3-Day18-NguyenQuynhTrang-2A202603477-MemorySystems4Agent\\.venv\\Scripts\\python.exe",
+        "lab/src/benchmark.py"
+      ],
+      "exit_code": 0
+    }
+  ]
+}
